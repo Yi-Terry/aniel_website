@@ -6,4 +6,4 @@ out/
 .env*.local
 
 # local notes
-ARCHITECTURE.md
+notes/*
