@@ -84,6 +84,7 @@ export const gear = [
 ];
 
 // The first catch is shown large. Leave `image` out to show a "coming soon" card.
+// `position` (optional) is a CSS object-position, e.g. "50% 30%", to tune the crop per photo.
 // Add new photos to public/images/ and reference them as "/images/your-file.jpg".
 export const catches = [
   {
@@ -93,8 +94,20 @@ export const catches = [
     alt: "Large yellowfin tuna held across the lap on a charter boat",
     tag: "Personal best",
   },
+  {
+    species: "Striped Bass",
+    location: "From the beach",
+    image: "/images/striped-bass.jpg",
+    alt: "Striped bass on the sand with a green-tube jig in its mouth, next to a spinning rod and reel",
+    position: "40% 100%", // optional: object-position, to choose which part of the photo shows
+  },
+  {
+    species: "Tautog (Tog)",
+    location: "Off the rocks",
+    image: "/images/tautog.jpg",
+    alt: "Tautog lying on the rocks next to a spinning rod and reel",
+    position: "100% 50%",
+  },
   { species: "Bluefin Tuna" },
-  { species: "Mahi-Mahi" },
-  { species: "Striped Bass" },
   { species: "Fluke" },
 ];

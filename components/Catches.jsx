@@ -61,6 +61,7 @@ export default function Catches({ catches }) {
                     src={c.image}
                     alt={c.alt || c.species}
                     fill
+                    style={c.position ? { objectPosition: c.position } : undefined}
                     sizes={featured ? "(max-width: 520px) 92vw, 560px" : "(max-width: 520px) 92vw, 280px"}
                   />
                 </button>
